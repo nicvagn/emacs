@@ -78,12 +78,13 @@
  '(neo-window-fixed-size nil)
  '(package-last-refresh-date "2025-09-14T14:05" t)
  '(package-selected-packages
-   '(all-the-icons avy cape centaur-tabs consult corfu-terminal counsel
-                   diminish evil-leader exec-path-from-shell
-                   flyspell-correct format-all magit marginalia
-                   neotree orderless python-black pyvenv rust-mode
-                   sbt-mode scad-mode scala-mode treesit-auto
-                   undo-tree vertico vterm web-mode yasnippet))
+   '(all-the-icons avy cape centaur-tabs consult corfu corfu-terminal
+                   counsel diminish evil evil-leader
+                   exec-path-from-shell flyspell-correct format-all
+                   magit marginalia neotree orderless python-black
+                   pyvenv rust-mode sbt-mode scad-mode scala-mode
+                   treesit-auto undo-tree vertico vterm web-mode
+                   yasnippet))
  '(package-vc-selected-packages
    '((treesit-fallback :vc-backend Git :url
                        "https://github.com/renzmann/treesit-fallback.git")

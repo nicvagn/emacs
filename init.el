@@ -332,11 +332,6 @@
    ("<f7>" . corfu-previous)
    ("<f8>" . keyboard-quit)))
 
-;; Terminal support for Corfu
-(use-package corfu-terminal
-  :unless (display-graphic-p)  ; Only load in terminal
-  :hook (after-init . corfu-terminal-mode))
-
 (use-package cape
   :init
   ;; Programming modes completion setup
