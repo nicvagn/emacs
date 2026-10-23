@@ -124,13 +124,13 @@
    #'command-completion-default-include-p)
   (use-short-answers t))
 
-(use-package chess
-  :ensure nil
-  :load-path "~/.config/emacs/lisp/chess/"
-  :config
-  (autoload 'chess "chess" "play chess" t)
-  ;; TODO add advice for initial chess window size (advice-add)
-  )
+;;(use-package chess
+  ;;:ensure nil
+  ;;:load-path "~/.config/emacs/lisp/chess/"
+  ;;:config
+  ;;(autoload 'chess "chess" "play chess" t)
+  ;;;; TODO add advice for initial chess window size (advice-add)
+  ;;)
 
 (use-package exec-path-from-shell
   :if (memq window-system '(pgtk wayland x))
