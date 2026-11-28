@@ -124,14 +124,6 @@
    #'command-completion-default-include-p)
   (use-short-answers t))
 
-;;(use-package chess
-  ;;:ensure nil
-  ;;:load-path "~/.config/emacs/lisp/chess/"
-  ;;:config
-  ;;(autoload 'chess "chess" "play chess" t)
-  ;;;; TODO add advice for initial chess window size (advice-add)
-  ;;)
-
 (use-package exec-path-from-shell
   :if (memq window-system '(pgtk wayland x))
   :config
@@ -556,6 +548,7 @@ Other buffer group by `centaur-tabs-get-group-name' with project name."
 ;; emacs built-in's
 (require 'project)
 (require 'flymake)
+(require 'org)
 ;; evil dvorak custom evil and key-map
 (require 'evil-dvorak-nrv)
 ;; find-file-in-project.el -- elpy wants it
@@ -580,8 +573,6 @@ Other buffer group by `centaur-tabs-get-group-name' with project name."
 (require 'functions-nrv)
 ;; mode hooks
 (require 'prepare-nrv)
-;; org
-(require 'org)
 ;; my own custom vterm
 (require 'vterm-nrv)
 ;; yasnippit completion at point
@@ -699,6 +690,8 @@ Other buffer group by `centaur-tabs-get-group-name' with project name."
 (add-hook 'scala-mode-hook (lambda () (nrv/set-tab 2)))
 (add-hook 'arduino-mode-hook (lambda () (nrv/set-tab 2)))
 (add-hook 'sh-mode (lambda () (nrv/set-tab 2)))
+;; org
+(add-hook 'org-mode #'prepare-org)
 ;; Delete trailing white space always
 (add-hook 'before-save-hook #'delete-trailing-whitespace)
 

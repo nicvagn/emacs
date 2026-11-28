@@ -33,8 +33,7 @@
               tab-width lisp-tab-width
               c-basic-offset lisp-tab-width)
   (local-set-key (kbd "M-l") 'eval-buffer)
-  (prepare-text)
-  )
+  (prepare-text))
 
 (defun prepare-c ()
   "Prepare for c devel"
@@ -44,6 +43,10 @@
   "Prepare for cpp devel"
   (prepare-c))
 
+(defun prepare-org ()
+  "prepare org."
+  (local-set-key (kbd "TAB") 'org-cycle)
+  (prepare-text))
 
 ;; ---- css mode ----
 (defun prepare-css ()
