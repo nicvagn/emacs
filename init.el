@@ -677,6 +677,7 @@ Other buffer group by `centaur-tabs-get-group-name' with project name."
 (with-eval-after-load 'shell-pop
   (global-set-key (kbd "<f4>") #'shell-pop))
 ;;_-_-_-_-_-_-_-_-_-_-_-_-_-Mode Hooks-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-
+(add-hook 'help-mode #'evil-leader-mode) ;; was not working in help buffers
 ;; always give inlay hints when available
 (add-hook 'eglot-managed-mode-hook #'eglot-inlay-hints-mode)
 ;; remove the legacy hook from flymake
