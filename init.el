@@ -568,7 +568,7 @@ Other buffer group by `centaur-tabs-get-group-name' with project name."
 (require 'sudo-nrv)
 ;; pretty colours
 (require 'rainbow-identifiers)
-(add-hook 'prog-mode-hook 'rainbow-identifiers-mode)
+(add-hook 'text-mode-hook 'rainbow-identifiers-mode)
 (require 'rainbow-delimiters)
 (rainbow-delimiters-mode 1)
 ;;; functions-nrv -- useful functions?
